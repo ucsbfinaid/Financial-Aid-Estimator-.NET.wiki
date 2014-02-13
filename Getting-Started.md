@@ -1,5 +1,3 @@
-# Getting Started
-
 To begin using the EFC Calculator from your web application, complete the following steps:
 
 1. Download the [latest binaries](https://github.com/ucsbfinaid/Financial-Aid-Estimator-.NET/releases)
