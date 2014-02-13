@@ -43,3 +43,29 @@ EfcProfile profile = calculator.GetDependentEfcProfile(args);
 
 Response.Write(profile.ExpectedFamilyContribution);
 ```
+
+## Full Example
+
+A full example of this simplified approach is provided in the [sample web application](https://github.com/ucsbfinaid/Financial-Aid-Estimator-.NET/blob/master/AidEstimation.Web/Simple/Dependent.aspx.cs).
+
+## Assumptions
+
+To reduce the number of arguments supplied estimator, the following values are "assumed":
+
+* "Age of Oldest Parent" is 45
+* "Parent's AGI" is equal to "Parent's Income"
+* Parents are tax filers
+* "Parent's Untaxed Income and Benefits" is equal to "Parent's Other Income"
+* "Parent's Additional Financial Information" is zero
+* "Student's AGI" is equal to "Student's Income"
+* Student is a tax filer
+* "Student's Untaxed Income and Benefits" is equal to "Student's Other Income"
+* "Student's Additional Financial Information" is zero
+* "Parent's Cash, Savings, and Checking" is equal to "Parent's Assets"
+* "Parent's Net Worth of Investments" is zero
+* "Parent's Net Worth of Business and/or Investment Farm" is zero
+* "Student's Cash, Savings, and Checking" is equal to "Student's Assets"
+* "Student's Net Worth of Investments" is zero
+* "Student's Net Worth of Business and/or Investment Farm" is zero
+* Student is NOT qualified for simplified formula
+* Student is enrolled for nine months
