@@ -64,11 +64,11 @@ efcOutput.Text = profile.ExpectedFamilyContribution.ToString("C");
 // Output: Awards
 AwardRange selfHelp = AwardRange.GetRangeFromValue(selfHelp, 1000);
 AwardRange grant = AwardRange.GetRangeFromValue(grant, 1000);
-AwardRange familyHelp = AwardRange.GetRangeFromValue(altHelp, 1000);
+AwardRange altHelp = AwardRange.GetRangeFromValue(altHelp, 1000);
 
 selfHelpAwardOutput.Text = selfHelp.ToString();
 grantAwardOutput.Text = grant.ToString();
-familyHelpAwardOutput.Text = familyHelp.ToString();
+altHelpAwardOutput.Text = altHelp.ToString();
 
 // Make a copy of the Cost of Attendance, so we can modify it
 CostOfAttendance displayCoa = new CostOfAttendance();
