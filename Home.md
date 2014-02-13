@@ -1,4 +1,4 @@
-Welcome to the wiki for the **.NET Financial Aid Estimator library**!
+Welcome to the wiki for the **.NET Financial Aid Estimator project**!
 
 * [Getting Started](Getting-Started)
 * [Validating User Input](Validating-User-Input)
