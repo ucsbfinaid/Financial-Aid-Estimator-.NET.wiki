@@ -5,3 +5,4 @@ Welcome to the wiki for the **.NET Financial Aid Estimator library**!
 * [Simplified Formula](Simplified-Formula)
 * [Cost of Attendance Estimator](Cost-of-Attendance-Estimator)
 * [Using Award Ranges](Using-Award-Ranges)
+* [Integrating an Institution's Financial Aid Formula](Integrating-an-Institution's-Financial-Aid-Formula)
