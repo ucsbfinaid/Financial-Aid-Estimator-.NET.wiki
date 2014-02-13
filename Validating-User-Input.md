@@ -71,6 +71,6 @@ Possible validation errors include providing letters where numbers are expected,
 positive values are allowed, or a higher number of household members in college than in
 the household.
 
-## Example
+## Full Example
 
 A full example is provided in the [sample web project](https://github.com/ucsbfinaid/Financial-Aid-Estimator-.NET/blob/master/AidEstimation.Web/Full/Dependent.aspx.cs).
