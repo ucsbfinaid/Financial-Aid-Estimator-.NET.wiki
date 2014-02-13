@@ -73,4 +73,4 @@ the household.
 
 ## Full Example
 
-A full example is provided in the [sample web project](https://github.com/ucsbfinaid/Financial-Aid-Estimator-.NET/blob/master/AidEstimation.Web/Full/Dependent.aspx.cs).
+A full example is provided in the [sample web application](https://github.com/ucsbfinaid/Financial-Aid-Estimator-.NET/blob/master/AidEstimation.Web/Full/Dependent.aspx.cs).
