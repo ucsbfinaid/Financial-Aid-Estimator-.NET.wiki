@@ -3,7 +3,7 @@ Given the variation in how each university calculates financial aid eligibility,
 Thus, each institution's financial aid estimator will make use of one or more tools from the library, including:
 
 * [Core EFC Formula](Getting-Started) or [Simplified Formula](Simplified-Formula)
-* [Validation](Validating-User-Input]
+* [Validation](Validating-User-Input)
 * [Cost of Attendance Estimator](Cost-of-Attendance-Estimator)
 * [Award Ranges](Using-Award-Ranges)
 
