@@ -38,7 +38,7 @@ if (validator.Errors.Any())
 }
 
 // Calculate EFC
-EfcCalculator calculator = EfcCalculatorConfigurationManager.GetEfcCalculator("1314");
+EfcCalculator calculator = EfcCalculatorConfigurationManager.GetEfcCalculator("1617");
 EfcProfile profile = calculator.GetDependentEfcProfile(args);
 
 Response.Write(profile.ExpectedFamilyContribution);
