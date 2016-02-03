@@ -55,7 +55,7 @@ if (validator.Errors.Any())
 }
 
 // Calculate
-EfcCalculator calculator = EfcCalculatorConfigurationManager.GetEfcCalculator("1314");
+EfcCalculator calculator = EfcCalculatorConfigurationManager.GetEfcCalculator("1617");
 EfcProfile profile = calculator.GetDependentEfcProfile(args);
 ```
 
