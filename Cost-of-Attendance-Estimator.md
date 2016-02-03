@@ -4,7 +4,7 @@ The .NET Financial Aid Estimator project includes a utility for easily estimatin
 2. Reference `Ucsb.Sa.FinAid.AidEstimation.dll`
 3. Reference `Ucsb.Sa.FinAid.AidEstimation.Utility.dll`
 
-Create an XML file (`AidEstimationConstants.1314.xml`) using the following format:
+Create an XML file (`AidEstimationConstants.1617.xml`) using the following format:
 
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
@@ -79,13 +79,13 @@ Create an XML file (`AidEstimationConstants.1314.xml`) using the following forma
 Add the following to the `appSettings` section in your Web.config:
 
 ```xml
-<add key="AidEstimation.Constants.1314" value="~/App_Data/AidEstimationConstants.1314.xml" />
+<add key="AidEstimation.Constants.1314" value="~/App_Data/AidEstimationConstants.1617.xml" />
 ```
 
 You can now use the cost of attendance estimator:
 
 ```csharp
-CostOfAttendanceEstimator coaEstimator = CostOfAttendanceEstimatorConfigurationManager.GetCostOfAttendanceEstimator("1314");
+CostOfAttendanceEstimator coaEstimator = CostOfAttendanceEstimatorConfigurationManager.GetCostOfAttendanceEstimator("1617");
 CostOfAttendance coa = coaEstimator.GetCostOfAttendance(EducationLevel.Undergraduate, HousingOption.OffCampus);
 
 CostOfAttendanceItem item = coa.Items[0];
