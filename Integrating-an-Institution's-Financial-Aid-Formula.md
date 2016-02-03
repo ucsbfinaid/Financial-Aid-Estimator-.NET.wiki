@@ -44,11 +44,11 @@ if (validator.Errors.Any())
 }
 
 // Calculate EFC
-EfcCalculator calculator = EfcCalculatorConfigurationManager.GetEfcCalculator("1314");
+EfcCalculator calculator = EfcCalculatorConfigurationManager.GetEfcCalculator("1617");
 EfcProfile profile = calculator.GetDependentEfcProfile(args);
 
 // Determine Cost of Attendance
-CostOfAttendanceEstimator coaEstimator = CostOfAttendanceEstimatorConfigurationManager.GetCostOfAttendanceEstimator("1314");
+CostOfAttendanceEstimator coaEstimator = CostOfAttendanceEstimatorConfigurationManager.GetCostOfAttendanceEstimator("1617");
 CostOfAttendance coa = coaEstimator.GetCostOfAttendance(EducationLevel.Undergraduate, HousingOption.OnCampus);
 
 // Use calculated EFC values and COA values to estimate financial aid
