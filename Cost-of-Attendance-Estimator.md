@@ -79,7 +79,7 @@ Create an XML file (`AidEstimationConstants.1617.xml`) using the following forma
 Add the following to the `appSettings` section in your Web.config:
 
 ```xml
-<add key="AidEstimation.Constants.1314" value="~/App_Data/AidEstimationConstants.1617.xml" />
+<add key="AidEstimation.Constants.1617" value="~/App_Data/AidEstimationConstants.1617.xml" />
 ```
 
 You can now use the cost of attendance estimator:
