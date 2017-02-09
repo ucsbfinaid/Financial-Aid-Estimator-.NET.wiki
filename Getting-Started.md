@@ -1,20 +1,20 @@
 To begin using the EFC Calculator from your web application, complete the following steps:
 
 1. Download the [latest binaries](https://github.com/ucsbfinaid/Financial-Aid-Estimator-.NET/releases)
-2. Download [Efc.CalculationConstants.1617.xml](https://raw.githubusercontent.com/ucsbfinaid/Financial-Aid-Estimator-.NET/master/Constants/EfcCalculationConstants.1617.xml)
+2. Download [Efc.CalculationConstants.1718.xml](https://raw.githubusercontent.com/ucsbfinaid/Financial-Aid-Estimator-.NET/master/Constants/EfcCalculationConstants.1718.xml)
 3. Reference `Ucsb.Sa.FinAid.AidEstimation.EfcCalculation.dll`
 4. Reference `Ucsb.Sa.FinAid.AidEstimation.Utility.dll`
-5. Place `EfcCalculationConstants.1617.xml` in `App_Data`
+5. Place `EfcCalculationConstants.1718.xml` in `App_Data`
 6. Add the following to the `appSettings` section in your Web.config:
 
 ```xml
-<add key="EfcCalculation.Constants.1617" value="~/App_Data/EfcCalculationConstants.1617.xml"/>
+<add key="EfcCalculation.Constants.1718" value="~/App_Data/EfcCalculationConstants.1718.xml"/>
 ```
 
 You can now use the EFC calculator:
 
 ```csharp
-EfcCalculator calculator = EfcCalculatorConfigurationManager.GetEfcCalculator("1617");
+EfcCalculator calculator = EfcCalculatorConfigurationManager.GetEfcCalculator("1718");
 
 DependentEfcCalculatorArguments arguments = new DependentEfcCalculatorArguments();
 
