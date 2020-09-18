@@ -1,0 +1,1 @@
+UC Davis has provided an example application demonstrating how the aid estimator libraries could be used within an ASP.NET Core MVC application. For more information, read the [application's README](https://github.com/ucsbfinaid/Financial-Aid-Estimator-.NET/tree/master/UCD.AidEstimatior).
